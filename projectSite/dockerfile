@@ -10,7 +10,7 @@
 #
 
 
-# Use Python's Alpine Linux image as the base
+# Use Python's Alpine Linux (version 3.25) image as the base
 FROM python:3.14.11-alpine3.25
 
 # Set directory of where the site files and its configurations are stored
@@ -21,3 +21,9 @@ COPY requirements.txt ./
 
 # Install required packages for the site 
 RUN pip install --no-cache-dir -r requirements.txt
+
+# Copy all site configurations and files to the work directory
+COPY . .
+
+# Execute instruction to run web server when container is deployed
+CMD [ "python", "manage.py", "runserver" ]
