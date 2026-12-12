@@ -1,0 +1,32 @@
+
+#
+# Portfolio Website (Dockerfile)
+#
+# Author: Damian Labedzki (dames2006)
+#
+# Description: Creates a custom docker image for setting up and hosting the portfolio
+#              site inside its own container. The image will require a Python base image
+#              to run the django framework that will host the site inside the container.
+#
+
+
+# Use Python's Alpine Linux (version 3.25) image as the base
+FROM python:3.14.11-alpine3.25
+
+# Set directory of where the site files and its configurations are stored
+WORKDIR /usr/src/site
+
+# Copy the requirements.txt file for installing required packages via pip
+COPY requirements.txt ./
+
+# Install required packages for the site 
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Copy all site configurations and files to the work directory
+COPY . .
+
+# Listen on container port 8000
+EXPOSE 8000
+
+# Execute instruction to run web server when container is deployed
+CMD [ "python", "manage.py", "runserver", "0.0.0.0:8000" ]
