@@ -74,10 +74,8 @@ WSGI_APPLICATION = 'projectSite.wsgi.application'
 
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.mysql',
-        'OPTIONS': {
-            'read_default_file': '../sql.cnf',
-        },
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': 'portfolio_db',
     }
 }
 

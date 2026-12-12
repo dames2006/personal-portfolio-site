@@ -1,0 +1,20 @@
+
+#
+# Portfolio Website (Docker Compose file)
+#
+# Author: 
+#
+# Description: 
+#
+
+services:
+  full-stack:
+    build:
+      context: .
+    ports:
+      - 8000:8000
+    volumes:
+      - site-data:/data
+
+volumes:
+  site-data:
