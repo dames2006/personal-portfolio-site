@@ -17,7 +17,7 @@ services:
     ports:
       - 8000:8000
     volumes:
-      - site-data:/data
+      - site-data:/app
 
 # Volumes to build for storing container data to local host
 volumes:

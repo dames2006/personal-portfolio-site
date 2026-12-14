@@ -1,5 +1,0 @@
-[client]
-database = PORTFOLIO
-user = DAMES
-password = DAMES
-default-character-set = utf8mb4
