@@ -1,0 +1,22 @@
+
+#
+# Portfolio website (dockerfile)
+#
+# Name: test environment
+# Author: Damian Labedzki
+#
+# Description: Creates container for testing HTML/CSS files and the database
+#              before officially deploying any changes/additions to the official
+#              website.
+#
+#        NOTE: Database is not included within this dockerfile.
+#
+
+# Use Apache httpd (alpine) for base image
+FROM httpd:alpine3.25
+
+# Copy all site files to web server container
+COPY siteFiles/ /usr/local/apache2/htdocs/
+
+# List on port 80 of the container
+EXPOSE 80
