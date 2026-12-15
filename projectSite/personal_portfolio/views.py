@@ -5,6 +5,6 @@ from django.template import Context, Template
 
 
 # Create your views here.
-def homepage(request):
+def index(request):
     context = None
-    return render(request, "personal_portfolio/home.html", context)
+    return render(request, "personal_portfolio/index.html", context)

@@ -20,5 +20,5 @@ from personal_portfolio import views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('portfolio/home', views.homepage)
+    path('home', views.index)
 ]
