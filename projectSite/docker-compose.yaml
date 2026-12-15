@@ -2,11 +2,14 @@
 #
 # Portfolio Website (Docker Compose file)
 #
-# Author: 
+# Author: Damian Labedzki (dames2006)
 #
-# Description: 
+# Description: Builds and Composes the required containers and
+#              files to deploy the website. 
 #
 
+
+# Container services to build
 services:
   full-stack:
     build:
@@ -14,7 +17,8 @@ services:
     ports:
       - 8000:8000
     volumes:
-      - site-data:/data
+      - site-data:/app
 
+# Volumes to build for storing container data to local host
 volumes:
   site-data:
