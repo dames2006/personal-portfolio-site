@@ -2,20 +2,39 @@
 
 body {
 
-    background-color: black;
+    background-color: #0071b8;
+
+    font-family: sans-serif;
 
 }
 
-
-h1 {
-
-    text-align: center;
-    color: white;
+.navbar {
     background-color: grey;
     border-radius: 5px;
-
+    border: 2px solid black;
 }
 
-.navbar li {
+#title {
     color: white;
+    text-align: center;
+    padding: 2px;
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding-bottom: 4px;
+    list-style: none;
+}
+
+.navbar a {
+    padding: 0 2em;
+    text-decoration: none;
+    color: white;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: darkslategrey;
 }
