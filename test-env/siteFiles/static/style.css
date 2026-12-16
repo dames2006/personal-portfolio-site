@@ -52,8 +52,23 @@ body {
     border-radius: 5px;
 }
 
+.section { 
+    display: flex;
+    align-items: flex-start;
+    gap: 10%;
+}
+
 .description {
     margin: 12px;
     color: black;
     max-width: 50%;
 }
+
+.image {
+    margin: 12px;
+    border: 3px solid black;
+    border-radius: 3px;
+    align-self: center;
+}
+
+.projectEntry h2 { margin: 20px 25%; }
