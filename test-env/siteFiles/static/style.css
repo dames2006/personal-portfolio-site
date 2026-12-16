@@ -8,16 +8,22 @@ body {
 
 }
 
-.navbar {
-    background-color: grey;
-    border-radius: 5px;
-    border: 2px solid black;
-}
-
 #title {
     color: white;
     text-align: center;
     padding: 2px;
+}
+
+#header {
+    color: black;
+    text-align: center;
+    padding: 1px;
+}
+
+.navbar {
+    background-color: grey;
+    border-radius: 5px;
+    border: 2px solid black;
 }
 
 .navbar ul {
@@ -37,4 +43,17 @@ body {
 
 .navbar a:hover {
     color: darkslategrey;
+}
+
+
+.overview {
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+.description {
+    margin: 12px;
+    color: black;
+    max-width: 50%;
 }
