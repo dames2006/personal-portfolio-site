@@ -12,6 +12,29 @@
 #
 
 
+result=$(docker ps -aqf name=projectsite-full-stack)
+
+if [[ -n "$result" ]]; then
+
+	echo "WARNING: Container is already running. Would you like to re-deploy container? [y/n]"
+
+	read response
+
+	if [[ "$response" == "y" || "$response" == "Y" ]]; then
+
+		echo ---- SHUTTING DOWN CURRENT CONTAINER ----
+
+		docker compose down
+
+		echo ---- SHUTDOWN COMPLETE ----
+
+	else
+		echo ---- OPERATION CANCELLED ----
+		exit
+
+	fi
+fi
+
 # Message for starting up and deploying website
 echo ------ STARTING UP PORTFOLIO SITE ------
 
