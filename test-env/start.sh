@@ -8,6 +8,7 @@
 # Description: Script for deploying test environment container
 #
 
+
 # Checks if there is already a container deployed
 result=$(docker ps -aqf name=test-env-web-1)
 
@@ -19,12 +20,5 @@ if [[ -n "$result" ]]; then
 	exit
 fi
 
-
-# Starting deployment message
-echo ---- DEPLOYING TEST ENVIRONMENT ----
-
-# Command to execute for deploying test-environment container
+# Execute command for deploying container
 docker compose up --build -d
-
-# Success message
-echo ---- DEPLOYMENT COMPLETE ----
