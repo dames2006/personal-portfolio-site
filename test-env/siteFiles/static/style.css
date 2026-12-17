@@ -48,12 +48,17 @@ body {
     color: black;
     text-align: center;
     padding: 1px;
+    border-bottom: 2px solid black;
 }
 
 #subheader {
     text-align: center;
     max-width: 50%;
     margin: 5px 0;
+}
+
+#subsection {
+    margin: 0;
 }
 
 .overview, .projects, .resume {
@@ -81,6 +86,10 @@ body {
     max-width: 50%;
 }
 
+.features li {
+    margin-top: 10px;
+}
+
 .image {
     margin: 15px auto;
     border: 3px solid black;
@@ -91,12 +100,11 @@ body {
 .resume img {
     border: 2px solid black;
     border-radius: 3px;
-    margin: 0 0 15px 0;
+    margin: 15px 0 15px 0;
 }
 
 .video { 
     margin: auto;
-    margin-bottom: 10px;
     border: 2px solid black;
     border-radius: 4px;
 }
