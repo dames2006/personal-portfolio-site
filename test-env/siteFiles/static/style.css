@@ -50,6 +50,7 @@ body {
 #subheader {
     text-align: center;
     max-width: 50%;
+    margin: 0;
 }
 
 .overview, .projects {
@@ -71,14 +72,20 @@ body {
 }
 
 .description {
-    margin: 12px;
+    margin: 10px 12px;
     color: black;
     max-width: 50%;
 }
 
 .image {
-    margin: 12px;
+    margin: auto;
     border: 3px solid black;
     border-radius: 3px;
     align-self: center;
+}
+
+.video { 
+    margin: auto;
+    border: 2px solid black;
+    border-radius: 4px;
 }
