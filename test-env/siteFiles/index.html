@@ -151,7 +151,8 @@
 
                         <p>
                             A web application that allows sales associates to create quotes for customers stored in a
-                            legacy database. I built it with PHP, HTML/CSS, and SQL, and containerized it with Docker.
+                            legacy database. I built it with PHP, HTML/CSS, and SQL as part of a four-person group for a university course, and 
+                            containerized it with Docker.
                         </p>
 
                         <h3 id="subsection"><u>Features</u></h3>
@@ -166,9 +167,15 @@
                         <h3 id="subsection"><u>Notes</u></h3>
 
                         <p>
-                            Here will be the notes section. Still currently under development phase. It will explain additional work
-                            such as DevOps (containerization & deployment) and the cloud (instances/environments).
+                            To isolate and host the application, I containerized the application with 
+                            a Dockerfile that builds the web image and a Docker Compose file that runs 
+                            the web and database in separate containers. A Bash script automates shutdown by
+                            saving the database to a SQL dump on the local machine, then stopping the containers.
                         </p>
+
+                        <h4>Repository Link: 
+                            <a href="https://github.com/TimParp/csci467-group-project">https://github.com/TimParp/csci467-group-project</a>
+                        </h4>
 
                     </div>
 
@@ -189,26 +196,30 @@
                     <div class="description">
 
                         <p>
-                            Project entry rest for toy web store project. Currently under development stages.
-                            Toy web store project is completed. Include repo link & embedded demo video of the
-                            system.
+                            A web-based toy store with role-based access for customers, employees, and owners. I built it
+                            with HTML/CSS, PHP, and SQL as part of a four-person group for a university course.
                         </p>
 
                         <h3 id="subsection"><u>Features</u></h3>
 
                         <ul class="features">
-                            <li>Feature #1</li>
-                            <li>Feature #2</li>
-                            <li>Feature #3</li>
-                            <li>Feature #4</li>
+                            <li>Customers can browse toys, view full product details, and place orders, with quantities limited by available stock.</li>
+                            <li>Employees can view and edit orders, update order statuses, and add notes.</li>
+                            <li>The owner can manage inventory and restock products.</li>
                         </ul>
 
                         <h3 id="subsection"><u>Notes</u></h3>
 
                         <p>
-                            Here will be the notes section. Still currently under development phase. It will explain additional work
-                            done such as DevOps (containerization & deployment), cloud computing (instances/environments), etc.
+                            The back end is written in PHP and connects to a SQL database that stores products, inventory
+                            levels, orders, and user accounts. The application enforces each user's role on the server and
+                            validates order quantities against current stock, so customers can't order more than what is
+                            available.
                         </p>
+
+                        <h4>Repository Link: 
+                            <a href="https://github.com/Steven2257/CSCI466-Store">https://github.com/Steven2257/CSCI466-Store</a>
+                        </h4>
                     </div>
 
                     <div class="video">
