@@ -1,124 +1,315 @@
-
 html {
-    scroll-behavior: smooth;
+  scroll-behavior: smooth;
+}
+
+
+
+/* Base styles. Include padding and borders in the declared width. */
+* {
+  box-sizing: border-box;
+}
+
+
+
+/* Shared colors and space above sections reached through navigation links. */
+:root {
+  --ink: #13284a;
+
+  --blue: #1556bf;
+
+  --line: #d3ddeb;
+
+  scroll-padding-top: 1rem;
 }
 
 body {
-
-    background-color: #0071b8;
-
-    font-family: sans-serif;
-
-}
-
-#title {
-    color: white;
-    text-align: center;
-    padding: 2px;
-}
-
-.navbar {
-    background-color: grey;
-    border-radius: 5px;
-    border: 2px solid black;
-}
-
-.navbar ul {
-    display: flex;
-    justify-content: center;
-    margin: 0;
-    padding-bottom: 4px;
-    list-style: none;
-}
-
-.navbar a {
-    padding: 0 2em;
-    text-decoration: none;
-    color: white;
-    transition: color 0.3s;
-}
-
-.navbar a:hover {
-    color: darkslategrey;
+  margin: 0;
+  color: #374965;
+  font: 17px/1.6 "Segoe UI", Arial, sans-serif;
 }
 
 
 
-#header {
-    color: black;
-    text-align: center;
-    padding: 1px;
-    border-bottom: 2px solid black;
+/* Navigation and page width. The shared container keeps the header, content and footer aligned. */
+header {
+  border-bottom: 1px solid var(--line);
 }
 
-#subheader {
-    text-align: center;
-    max-width: 50%;
-    margin: 5px 0;
+nav, main, footer {
+  width: min(1080px, 90%);
+  margin: auto;
 }
 
-#subsection {
-    margin: 0;
+nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 3vw, 40px);
+  min-height: 72px;
 }
 
-.overview, .projects, .resume {
-    background-color: white;
-    border: 2px solid black;
-    border-radius: 5px;
+
+
+/* Links and expandable headings share a color and keyboard focus treatment. */
+a, summary {
+  color: var(--blue);
+  font-weight: 600;
+  text-underline-offset: 4px;
 }
 
-.section { 
-    display: flex;
-    align-items: flex-start;
-    justify-content: space-around;
+a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
 }
 
-.projectEntry { 
-    display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
-    border-bottom: 2px solid black;
+nav a {
+  text-decoration: none;
+  color: var(--ink);
 }
 
-.description {
-    margin: auto 12px;
-    color: black;
-    max-width: 50%;
+.brand {
+  margin-right: auto;
+  font: bold 22px Georgia, serif;
+  letter-spacing: -.04em;
 }
 
-.features li {
-    margin-top: 10px;
+a:hover, summary:hover {
+  text-decoration: underline;
 }
 
-.image {
-    margin: 15px auto;
-    border: 3px solid black;
-    border-radius: 3px;
-    align-self: center;
+:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 4px;
 }
 
+
+
+/* Desktop layout. The intro reserves 30% for the portrait; project columns are sized below. */
+.intro, .projectEntry {
+  display: grid;
+  align-items: center;
+  gap: clamp(32px, 6vw, 96px);
+}
+
+.intro {
+  grid-template-columns: 1fr 30%;
+  padding: clamp(40px, 5vw, 76px) 0;
+}
+
+.intro img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: 50% 34%;
+  border-radius: 50%;
+}
+
+.intro p:not(.label) {
+  max-width: 58ch;
+  font-size: clamp(17px, 1.55vw, 21px);
+}
+
+
+
+/* Typography. clamp() scales headings with the viewport between fixed minimum and maximum sizes. */
+h1, h2, h3 {
+  font-family: Georgia, serif;
+  color: var(--ink);
+  font-weight: normal;
+  line-height: 1.08;
+  letter-spacing: -.045em;
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(46px, 7vw, 94px);
+}
+
+h1 span, .label {
+  color: var(--blue);
+}
+
+.label {
+  font: bold 13px/1.5 Consolas, monospace;
+  text-transform: uppercase;
+  letter-spacing: .07em;
+  margin: 0 0 14px;
+}
+
+
+
+/* Primary link from the introduction to the projects. */
+.cta {
+  background: var(--blue);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  margin-top: 6px;
+}
+
+.cta:hover {
+  background: var(--ink);
+}
+
+h2 {
+  font-size: clamp(36px, 4vw, 54px);
+  padding-bottom: 22px;
+  border-bottom: 2px solid var(--ink);
+}
+
+h3 {
+  font-size: clamp(30px, 3vw, 40px);
+}
+
+
+
+/* Project rows. Give the gallery slightly more space than the description. */
+.projectEntry {
+  grid-template-columns: 1fr 1.15fr;
+  padding: 44px 0;
+  align-items: start;
+}
+
+.projectEntry + .projectEntry, footer {
+  border-top: 1px solid var(--line);
+}
+
+
+
+/* Clickable heading for the native details element. */
+summary {
+  cursor: pointer;
+  padding: 10px 0;
+}
+
+ul {
+  padding-left: 1.2em;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+
+
+/* Four links fill two equal columns in reading order. minmax(0, 1fr) lets each column shrink. */
 .bundle {
-    display: flex;
-    flex-wrap: wrap balance;
-    justify-content: center;
-    margin-bottom: 20px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
 }
 
+.bundle a {
+  display: block;
+  font-size: 15px;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+
+
+/* Crop the preview to 16:9 without stretching it or changing the original file. */
 .bundle img {
-    width: 250px;
-    height: auto;
-    object-fit: cover;
-    border: 2px solid black;
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 6px;
 }
 
-.resume img {
-    border: 2px solid black;
-    border-radius: 3px;
-    margin: 15px 0 15px 0;
+.bundle a:hover img {
+  outline: 2px solid var(--blue);
 }
 
-.video { 
-    margin: auto;
-    border: 2px solid black;
-    border-radius: 4px;
+.bundle span::after {
+  content: '↗';
+  color: var(--blue);
+  margin-left: 6px;
+}
+
+
+
+/* Résumé labels and values share one grid so each pair lines up. */
+#resume {
+  padding: 24px 0 40px;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: 22% 1fr;
+  gap: 1rem;
+}
+
+dt {
+  font-weight: bold;
+  color: var(--ink);
+}
+
+dd {
+  margin: 0;
+}
+
+footer {
+  text-align: right;
+  padding: 16px 0;
+}
+
+
+
+/* Tablet: stack each gallery below its description, keeping two photos per row. */
+@media (max-width: 800px) {
+  .projectEntry {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 32px 0;
+  }
+
+  .intro {
+    gap: 18px;
+  }
+}
+
+
+
+/* Phone: move the portrait above the introduction and stack each résumé label above its value. */
+@media (max-width: 620px) {
+  nav {
+    font-size: 14px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .brand {
+    font-size: 17px;
+  }
+
+  .intro {
+    grid-template-columns: 1fr;
+  }
+
+  .intro img {
+    grid-row: 1;
+    width: 112px;
+  }
+
+  .bundle {
+    gap: 12px;
+  }
+
+  .bundle a {
+    font-size: 14px;
+  }
+
+  dl {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  dd {
+    margin-bottom: 12px;
+  }
 }
