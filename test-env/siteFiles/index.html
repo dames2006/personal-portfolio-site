@@ -1,15 +1,314 @@
 
-    <head>
+<!doctype html>
+<html lang="en">
 
-        <link rel="stylesheet" href="static/style.css">
-        <title> Homepage </title>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Damian Labedzki | Portfolio</title>
+  <link rel="stylesheet" href="static/style.css">
+</head>
 
-    </head>
 
-    <body>
 
-        <h1>Homepage</h1>
+<body id="home">
 
-    </body>
 
+  <!-- Navigation links -->
+  <header>
+    <nav aria-label="Main">
+      <a class="brand" href="#home">Damian Labedzki</a>
+      <a href="#projects">Projects</a>
+      <a href="#resume">Résumé</a>
+    </nav>
+  </header>
+
+
+  <main>
+
+    <!-- Introduction and portrait. The project button jumps to the list below. -->
+    <section class="intro" aria-labelledby="hello">
+      <div>
+
+        <p class="label">Computer science / Northern Illinois University</p>
+        <h1 id="hello">Hi, I’m Damian<span>.</span></h1>
+
+
+        <p>
+          I troubleshoot computers at Geek Squad and run a Proxmox lab at home. I’m
+          studying computer science at Northern Illinois University and working toward a
+          career in cloud and DevOps engineering.
+        </p>
+
+        <a class="cta" href="#projects">Explore projects ↓</a>
+      </div>
+
+      <img src="static/profile_photo.jpg" alt="Damian Labedzki">
+    </section>
+
+
+
+
+    <!-- To add a project, copy one entire article and update its text, links and gallery. -->
+    <section id="projects">
+      <h2>Projects</h2>
+
+
+      <!-- Proxmox Homelab -->
+      <article class="projectEntry">
+        <div>
+          <p class="label">01 / Proxmox · In progress</p>
+          <h3>Proxmox Homelab</h3>
+
+          <p>
+            I’m building a home lab to practice virtualization and system
+            administration. I use Proxmox to explore how to run and manage services on
+            my own hardware.
+          </p>
+
+          <!-- The browser toggles the content below the summary. -->
+          <details>
+
+            <summary>Features and technical notes</summary>
+
+            <ul>
+              
+              <li>
+                Feature #1
+              </li>
+
+              <li>
+                Feature #2
+              </li>
+
+              <li>Feature #3</li>
+            </ul>
+
+            <p>
+              <b>NOTE:</b> Enter notes here...
+            </p>
+            
+          </details>
+        </div>
+
+
+        <!-- Replace 01.jpg through 04.jpg in this project’s folder, in reading order. -->
+        <!-- Keep href and src in sync: the link opens the original, while CSS crops the thumbnail. -->
+        <!-- The visible caption names the link, so the placeholder has an empty alt attribute. -->
+        <div class="bundle" role="group" aria-label="Proxmox Homelab gallery">
+          
+          <a href="static/projects/homelab/01.jpg">
+            <img src="static/projects/homelab/01.jpg" alt="" width="800" height="450">
+            <span>Lab setup</span>
+          </a>
+
+          <a href="static/projects/homelab/02.jpg">
+            <img src="static/projects/homelab/02.jpg" alt="" width="800" height="450">
+            <span>Server hardware</span>
+          </a>
+
+          <a href="static/projects/homelab/03.jpg">
+            <img src="static/projects/homelab/03.jpg" alt="" width="800" height="450">
+            <span>Proxmox console</span>
+          </a>
+
+          <a href="static/projects/homelab/04.jpg">
+            <img src="static/projects/homelab/04.jpg" alt="" width="800" height="450">
+            <span>Services</span>
+          </a>
+
+        </div>
+      </article>
+
+
+
+
+      <!-- Quote Management System -->
+      <article class="projectEntry">
+
+        <div>
+          <p class="label">02 / PHP · SQL · Docker</p>
+          <h3>Quote Management System</h3>
+
+          <p>
+            Sales associates can create quotes for customers in a legacy database. I
+            built this web app with three classmates using PHP, HTML, CSS and SQL, then
+            containerized it with Docker.
+          </p>
+
+          <!-- The browser toggles the content below the summary. -->
+          <details>
+            <summary>Features and technical notes</summary>
+
+            <ul>
+              <li>
+                Role-based sign-in for sales associates, administrators, and
+                headquarters employees.
+              </li>
+
+              <li>
+                A quote dashboard with filtering by customer contact and status (draft,
+                finalized, or sanctioned), plus CSV export.
+              </li>
+
+              <li>
+                A detailed view for each quote, with the option to edit, update status,
+                or print it.
+              </li>
+
+              <li>
+                Administrative tools for adding and deleting employees and managing
+                quotes.
+              </li>
+            </ul>
+
+            <p>
+              <b>NOTE:</b> To isolate and host the application, I containerized the application with
+              a Dockerfile that builds the web image and a Docker Compose file that runs
+              the web and database in separate containers. A Bash script automates
+              shutdown by saving the database to a SQL dump on the local machine, then
+              stopping the containers.
+            </p>
+
+          </details>
+
+          <a class="repo" href="https://github.com/TimParp/csci467-group-project">
+            View repository ↗
+          </a>
+
+        </div>
+
+        <!-- Replace 01.jpg through 04.jpg in this project’s folder, in reading order. -->
+        <!-- Keep href and src in sync: the link opens the original, while CSS crops the thumbnail. -->
+        <!-- The visible caption names the link, so the placeholder has an empty alt attribute. -->
+        <div class="bundle" role="group" aria-label="Quote Management System gallery">
+          
+          <a href="static/projects/quotes/01.jpg">
+            <img src="static/projects/quotes/01.jpg" alt="" width="800" height="450">
+            <span>Sign-in</span>
+          </a>
+
+          <a href="static/projects/quotes/02.jpg">
+            <img src="static/projects/quotes/02.jpg" alt="" width="800" height="450">
+            <span>Dashboard</span>
+          </a>
+
+          <a href="static/projects/quotes/03.jpg">
+            <img src="static/projects/quotes/03.jpg" alt="" width="800" height="450">
+            <span>Quote details</span>
+          </a>
+
+          <a href="static/projects/quotes/04.jpg">
+            <img src="static/projects/quotes/04.jpg" alt="" width="800" height="450">
+            <span>Sanctioned quote</span>
+          </a>
+
+        </div>
+      </article>
+
+
+
+
+      <!-- Toy Web Store -->
+      <article class="projectEntry">
+        <div>
+          <p class="label">03 / PHP · SQL · HTML & CSS</p>
+          <h3>Toy Web Store</h3>
+
+          <p>
+            I worked with three classmates to build an online toy store. Customers,
+            employees and owners each have their own tools for shopping, processing
+            orders and managing inventory.
+          </p>
+
+          <!-- The browser toggles the content below the summary. -->
+          <details>
+            <summary>Features and technical notes</summary>
+
+            <ul>
+              
+              <li>
+                Customers can browse toys, view full product details, and place orders,
+                with quantities limited by available stock.
+              </li>
+
+              <li>
+                Employees can view and edit orders, update order statuses, and add
+                notes.
+              </li>
+
+              <li>The owner can manage inventory and restock products.</li>
+            </ul>
+
+            <p>
+              <b>NOTE:</b> The back end is written in PHP and connects to a SQL database that stores
+              products, inventory levels, orders, and user accounts. The application
+              enforces each user's role on the server and validates order quantities
+              against current stock, so customers can't order more than what is
+              available.
+            </p>
+          </details>
+
+          <a class="repo" href="https://github.com/Steven2257/CSCI466-Store">
+            View repository ↗
+          </a>
+        </div>
+
+        <!-- Replace 01.jpg through 04.jpg in this project’s folder, in reading order. -->
+        <!-- Keep href and src in sync: the link opens the original, while CSS crops the thumbnail. -->
+        <!-- The visible caption names the link, so the placeholder has an empty alt attribute. -->
+        <div class="bundle" role="group" aria-label="Toy Web Store gallery">
+          
+          <a href="static/projects/store/01.jpg">
+            <img src="static/projects/store/01.jpg" alt="" width="800" height="450">
+            <span>Storefront</span>
+          </a>
+
+          <a href="static/projects/store/02.jpg">
+            <img src="static/projects/store/02.jpg" alt="" width="800" height="450">
+            <span>Product details</span>
+          </a>
+
+          <a href="static/projects/store/03.jpg">
+            <img src="static/projects/store/03.jpg" alt="" width="800" height="450">
+            <span>Owner inventory</span>
+          </a>
+
+          <a href="static/projects/store/04.jpg">
+            <img src="static/projects/store/04.jpg" alt="" width="800" height="450">
+            <span>Employee view</span>
+          </a>
+
+        </div>
+      </article>
+    </section>
+
+
+
+
+    <!-- Résumé: each dt names a category and the following dd contains its details. -->
+    <section id="resume">
+      <h2>Résumé</h2>
+
+      <dl>
+        <dt>Education</dt>
+        <dd>
+          B.S. in Computer Science, Northern Illinois University · Expected spring 2028
+        </dd>
+
+        <dt>Experience</dt>
+        <dd>Geek Squad · More than two years in help desk support and advanced repair</dd>
+
+        <dt>Certification</dt>
+        <dd>CompTIA A+</dd>
+
+        <dt>Career goal</dt>
+        <dd>Cloud solutions architect</dd>
+        
+      </dl>
+    </section>
+  </main>
+
+  <footer><a href="#home">Back to top ↑</a></footer>
+</body>
 </html>
