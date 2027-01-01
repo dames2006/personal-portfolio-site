@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="920" viewBox="0 0 1440 920"><title>Proxmox Homelab | Network architecture</title>
+<rect x="0" y="0" width="1440" height="920" rx="0" fill="#091624" stroke="none" stroke-width="2"/>
+<text x="57" y="83" font-family="Liberation Sans,Arial,sans-serif" font-size="51" font-weight="700" fill="#f4f8ff">Proxmox Homelab</text>
+<path d="M805 68h64" fill="none" stroke="#51e4bf" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 9"/>
+<text x="885" y="75" font-family="Liberation Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#b5c9dc">Encrypted tunnel</text>
+<path d="M1124 68h64" fill="none" stroke="#71bcff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="1204" y="75" font-family="Liberation Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#b5c9dc">Home LAN</text>
+<rect x="53" y="288" width="1334" height="577" rx="25" fill="#0c1e30" stroke="#2b4761" stroke-width="2"/>
+<g id="device285">
+<rect x="95" y="134" width="380" height="112" rx="16" fill="#11263b" stroke="#2b4761" stroke-width="2"/>
+<g transform="translate(130,169)">
+<path d="M5 2H43V30H5Z M1 36H47L43 30H5Z M20 14L24 18L31 10" fill="none" stroke="#51e4bf" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+</g>
+<text x="201" y="184" font-family="Liberation Sans,Arial,sans-serif" font-size="27" font-weight="700" fill="#f4f8ff">Remote device</text>
+<text x="201" y="216" font-family="Liberation Sans,Arial,sans-serif" font-size="21" font-weight="400" fill="#b5c9dc">Tailscale client</text>
+</g>
+<g id="device1155">
+<rect x="965" y="134" width="380" height="112" rx="16" fill="#11263b" stroke="#2b4761" stroke-width="2"/>
+<g transform="translate(1000,169)">
+<path d="M2 19L23 1L44 19M8 15V39H38V15M18 39V25H28V39" fill="none" stroke="#71bcff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+</g>
+<text x="1071" y="184" font-family="Liberation Sans,Arial,sans-serif" font-size="27" font-weight="700" fill="#f4f8ff">Home devices</text>
+<text x="1071" y="216" font-family="Liberation Sans,Arial,sans-serif" font-size="21" font-weight="400" fill="#b5c9dc">Local clients</text>
+</g>
+<path d="M285 246V349" fill="none" stroke="#51e4bf" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 9"/>
+<path d="M1155 246V309H1358V640H285V566M720 566V640M1155 566V640M720 640V704" fill="none" stroke="#71bcff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="285" cy="640" r="6" fill="#71bcff"/>
+<circle cx="720" cy="640" r="6" fill="#71bcff"/>
+<circle cx="1155" cy="640" r="6" fill="#71bcff"/>
+<g id="service0">
+<rect x="95" y="349" width="380" height="217" rx="16" fill="#11263b" stroke="#2b4761" stroke-width="2"/>
+<g transform="translate(121,374)">
+<path d="M1 10H38L30 2M38 10L30 18M38 30H1L9 22M1 30L9 38" fill="none" stroke="#51e4bf" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+</g>
+<text x="177" y="401" font-family="Liberation Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#51e4bf">SUBNET ROUTER  /  CONTAINER</text>
+<text x="121" y="457" font-family="Liberation Sans,Arial,sans-serif" font-size="30" font-weight="700" fill="#f4f8ff">Tailscale</text>
+<text x="121" y="501" font-family="Liberation Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#b5c9dc">Routes traffic to the home LAN</text>
+<text x="121" y="531" font-family="Liberation Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#b5c9dc">with IP forwarding enabled.</text>
+</g>
+<g id="service1">
+<rect x="530" y="349" width="380" height="217" rx="16" fill="#11263b" stroke="#2b4761" stroke-width="2"/>
+<g transform="translate(556,374)">
+<path d="M20 1L37 7V17Q37 31 20 40Q3 31 3 17V7Z M12 19L18 25L29 13" fill="none" stroke="#71bcff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+</g>
+<text x="612" y="401" font-family="Liberation Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#71bcff">DNS  /  LXC CONTAINER</text>
+<text x="556" y="457" font-family="Liberation Sans,Arial,sans-serif" font-size="30" font-weight="700" fill="#f4f8ff">Pi-hole</text>
+<text x="556" y="501" font-family="Liberation Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#b5c9dc">Blocks ads and resolves local</text>
+<text x="556" y="531" font-family="Liberation Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#b5c9dc">names for the site and host UI.</text>
+</g>
+<g id="service2">
+<rect x="965" y="349" width="380" height="217" rx="16" fill="#11263b" stroke="#2b4761" stroke-width="2"/>
+<g transform="translate(991,374)">
+<path d="M1 4H40V36H1Z M1 13H40M7 9H8M13 9H14M16 20L11 25L16 30M25 20L30 25L25 30" fill="none" stroke="#c4a8ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+</g>
+<text x="1047" y="401" font-family="Liberation Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#c4a8ff">WEB  /  HOSTED SERVICE</text>
+<text x="991" y="457" font-family="Liberation Sans,Arial,sans-serif" font-size="25" font-weight="700" fill="#f4f8ff">Personal Portfolio Website</text>
+<text x="991" y="501" font-family="Liberation Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#b5c9dc">Serves project galleries</text>
+<text x="991" y="531" font-family="Liberation Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#b5c9dc">and a résumé.</text>
+</g>
+<rect x="822" y="615" width="232" height="50" rx="25" fill="#143d60" stroke="#71bcff" stroke-width="2"/>
+<text x="938" y="648" fill="#f4f8ff" font-family="Liberation Sans,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="middle">Home subnet</text>
+<g id="Host">
+<rect x="95" y="704" width="1250" height="119" rx="16" fill="#11263b" stroke="#2b4761" stroke-width="2"/>
+<g transform="translate(124,742)">
+<path d="M1 2H45V19H1Z M1 25H45V42H1Z M8 10H12M8 33H12" fill="none" stroke="#71bcff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+</g>
+<text x="194" y="755" font-family="Liberation Sans,Arial,sans-serif" font-size="29" font-weight="700" fill="#f4f8ff">Proxmox VE</text>
+<text x="194" y="791" font-family="Liberation Sans,Arial,sans-serif" font-size="21" font-weight="400" fill="#b5c9dc">Mini PC  /  Web UI</text>
+<path d="M430 734v59" fill="none" stroke="#2b4761" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="478" y="755" font-family="Liberation Sans,Arial,sans-serif" font-size="26" font-weight="700" fill="#f4f8ff">AMD Ryzen 7 7730U</text>
+<text x="478" y="791" font-family="Liberation Sans,Arial,sans-serif" font-size="21" font-weight="400" fill="#b5c9dc">8 cores  /  16 threads</text>
+<path d="M815 734v59" fill="none" stroke="#2b4761" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="863" y="755" font-family="Liberation Sans,Arial,sans-serif" font-size="26" font-weight="700" fill="#f4f8ff">16 GB</text>
+<text x="863" y="791" font-family="Liberation Sans,Arial,sans-serif" font-size="21" font-weight="400" fill="#b5c9dc">RAM</text>
+<path d="M1079 734v59" fill="none" stroke="#2b4761" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="1127" y="755" font-family="Liberation Sans,Arial,sans-serif" font-size="26" font-weight="700" fill="#f4f8ff">512 GB</text>
+<text x="1127" y="791" font-family="Liberation Sans,Arial,sans-serif" font-size="21" font-weight="400" fill="#b5c9dc">Storage</text>
+</g>
+</svg>

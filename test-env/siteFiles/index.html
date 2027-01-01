@@ -74,7 +74,10 @@
             <ul>
               <li>
                 <b>Tailscale:</b> Provides secure remote access to devices and hosted services
-                from outside the home network.
+                from outside the home network. The container running Tailscale is configured
+                as a subnet router with IP forwarding enabled, allowing network traffic to be
+                routed between the Tailscale network and the local subnet without requiring
+                Tailscale to be installed on each destination device.
               </li>
 
               <li>
@@ -103,29 +106,28 @@
         </div>
 
 
-        <!-- Replace 01.jpg through 04.jpg in this project’s folder, in reading order. -->
-        <!-- Keep href and src in sync: the link opens the original, while CSS crops the thumbnail. -->
-        <!-- The visible caption names the link, so the placeholder has an empty alt attribute. -->
+
+
         <div class="bundle" role="group" aria-label="Proxmox Homelab gallery">
           
           <a href="static/projects/homelab/01.jpg">
-            <img src="static/projects/homelab/01.jpg" alt="" width="800" height="450">
-            <span>Current Network Architecture</span>
+            <img src="static/projects/homelab/01-thumbnail.jpg" alt="static/projects/homelab/default.jpg" width="800" height="450">
+            <span>Network Architecture</span>
           </a>
 
           <a href="static/projects/homelab/02.jpg">
-            <img src="static/projects/homelab/02.jpg" alt="" width="800" height="450">
-            <span>Proxmox Console</span>
+            <img src="static/projects/homelab/02.jpg" alt="static/projects/homelab/default.jpg" width="800" height="450">
+            <span>Proxmox Dashboard</span>
           </a>
 
           <a href="static/projects/homelab/03.jpg">
-            <img src="static/projects/homelab/03.jpg" alt="" width="800" height="450">
-            <span>Pi-hole Dashboard</span>
+            <img src="static/projects/homelab/03.jpg" alt="static/projects/homelab/default.jpg" width="800" height="450">
+            <span>Tailscale Console</span>
           </a>
 
           <a href="static/projects/homelab/04.jpg">
-            <img src="static/projects/homelab/04.jpg" alt="" width="800" height="450">
-            <span>Tailscale Console</span>
+            <img src="static/projects/homelab/04.jpg" alt="static/projects/homelab/default.jpg" width="800" height="450">
+            <span>Pi-hole Dashboard</span>
           </a>
 
         </div>
